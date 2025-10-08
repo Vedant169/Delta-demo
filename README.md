@@ -1,2 +1,8 @@
 # Delta-demo
 This is a demo for Git and GitHub class.
+
+# Teacher
+Shradha Khapra
+
+# Student
+Vedant Gupta
